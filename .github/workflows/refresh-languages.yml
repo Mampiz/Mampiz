@@ -1,7 +1,9 @@
-name: refresh language card
+name: refresh profile data
 
-# The language mix on the profile is generated here rather than fetched from a
-# hosted stats service, so it cannot break when somebody else's free tier does.
+# The language mix and the proof table are generated here rather than fetched
+# from a hosted stats service. At the time of writing github-readme-stats
+# answers 503 and both github-profile-trophy and github-readme-activity-graph
+# answer 402, and a broken image on a profile is worse than no image.
 on:
   schedule:
     - cron: "17 4 * * 1"   # Mondays, 04:17 UTC
@@ -20,19 +22,21 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Regenerate docs/assets/languages.svg
+      - name: Regenerate the language card and the proof table
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/languages.py
-
-      - name: Commit if it changed
         run: |
-          if git diff --quiet -- docs/assets/languages.svg; then
+          python3 scripts/languages.py
+          python3 scripts/proof.py
+
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet -- docs/assets/languages.svg README.md; then
             echo "no change"
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/assets/languages.svg
-          git commit -m "chore: refresh language card"
+          git add docs/assets/languages.svg README.md
+          git commit -m "chore: refresh profile data"
           git push
