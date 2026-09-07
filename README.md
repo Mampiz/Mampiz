@@ -41,14 +41,9 @@ What I actually enjoy is the unglamorous half: the failure path, the runbook, th
 
 ## What I've been building
 
-Every image below is a real recording from the repository it sits next to.
-
 <table>
   <tr>
-    <td width="44%" valign="top">
-      <a href="https://github.com/Mampiz/provenance-gate"><img src="https://raw.githubusercontent.com/Mampiz/provenance-gate/main/docs/assets/verify-f3.gif" alt="Three admission attempts: a genuine build admitted, an unsigned image rejected, and a genuinely signed image from the wrong workflow also rejected"/></a>
-    </td>
-    <td valign="top">
+    <td width="50%" valign="top">
 
 ### [provenance-gate](https://github.com/Mampiz/provenance-gate)
 
@@ -59,13 +54,7 @@ Admission control that ties a workload to the build that produced it. Not *this 
 The third attempt in that recording is the whole point: an image signed for real, by the same trusted builder, from the wrong workflow, refused anyway. A control that only catches unsigned images tells you nothing you didn't already know.
 
   </td>
-  </tr>
-
-  <tr>
-    <td width="44%" valign="top">
-      <a href="https://github.com/Mampiz/webapp-operator"><img src="https://raw.githubusercontent.com/Mampiz/webapp-operator/main/docs/assets/autoscaling.gif" alt="The operator reacting to load: the HorizontalPodAutoscaler adds replicas and the disruption budget follows"/></a>
-    </td>
-    <td valign="top">
+    <td width="50%" valign="top">
 
 ### [webapp-operator](https://github.com/Mampiz/webapp-operator)
 
@@ -77,12 +66,8 @@ Admission webhooks, Prometheus metrics, a Grafana dashboard, and scale numbers I
 
   </td>
   </tr>
-
   <tr>
-    <td width="44%" valign="top">
-      <a href="https://github.com/Mampiz/idp-backstage"><img src="https://raw.githubusercontent.com/Mampiz/idp-backstage/main/docs/assets/template-form.png" alt="The Backstage scaffolder form a developer fills in to get a repository and a running workload"/></a>
-    </td>
-    <td valign="top">
+    <td width="50%" valign="top">
 
 ### [idp-backstage](https://github.com/Mampiz/idp-backstage)
 
@@ -93,13 +78,7 @@ An Internal Developer Platform. Fill in that form and, before you finish reading
 My favourite part isn't the demo. It's the README section on what happens when it half-fails. Turns out that's the interesting engineering.
 
   </td>
-  </tr>
-
-  <tr>
-    <td width="44%" valign="top">
-      <a href="https://github.com/Mampiz/llm-gateway"><img src="https://raw.githubusercontent.com/Mampiz/llm-gateway/main/docs/assets/streaming.gif" alt="Tokens from a Claude model streaming through the gateway in OpenAI wire format"/></a>
-    </td>
-    <td valign="top">
+    <td width="50%" valign="top">
 
 ### [llm-gateway](https://github.com/Mampiz/llm-gateway)
 
@@ -111,12 +90,8 @@ Started as an excuse to write concurrent Go harder than a worker-pool tutorial. 
 
   </td>
   </tr>
-
   <tr>
-    <td width="44%" valign="top">
-      <a href="https://github.com/Mampiz/birdvision"><img src="https://raw.githubusercontent.com/Mampiz/birdvision/main/docs/images/image-detection.jpg" alt="The detector labelling bird species in a photograph, with confidence scores"/></a>
-    </td>
-    <td valign="top">
+    <td width="50%" valign="top">
 
 ### [BirdVision](https://github.com/Mampiz/birdvision)
 
@@ -127,16 +102,13 @@ My final degree project at UPC, built with a local environmental association. Po
 Two-stage YOLO12 training (101 species, mAP@0.5 of 0.910 on my own validation split) and an RTMP→HLS pipeline that draws boxes on a live stream. [Live demo](https://automatic-bird-identification-syste.vercel.app).
 
   </td>
-  </tr>
-
-  <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
 
 ### [mampiz.dev](https://github.com/Mampiz/mampiz.dev)
 
 `Astro` · `Tailwind` · `GitHub Pages`
 
-My portfolio: one static page, no client framework, a few kilobytes of inline JavaScript, and the same real recordings you see above instead of stock illustrations. [Have a look](https://mampiz.github.io/mampiz.dev/).
+My portfolio: one static page, no client framework, a few kilobytes of inline JavaScript, and real recordings of each project instead of stock illustrations. [Have a look](https://mampiz.github.io/mampiz.dev/).
 
   </td>
   </tr>
