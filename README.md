@@ -114,29 +114,6 @@ My portfolio: one static page, no client framework, a few kilobytes of inline Ja
   </tr>
 </table>
 
-<br>
-
-## Proof it runs
-
-<!-- proof:start -->
-
-| | CI | Latest release | Tests |
-|---|---|---|---|
-| **[provenance-gate](https://github.com/Mampiz/provenance-gate)** | [![ci](https://github.com/Mampiz/provenance-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/Mampiz/provenance-gate/actions/workflows/ci.yml) | unreleased | 23 |
-| **[webapp-operator](https://github.com/Mampiz/webapp-operator)** | [![ci](https://github.com/Mampiz/webapp-operator/actions/workflows/test.yml/badge.svg)](https://github.com/Mampiz/webapp-operator/actions/workflows/test.yml) | `v1.0.0` | 42 |
-| **[llm-gateway](https://github.com/Mampiz/llm-gateway)** | [![ci](https://github.com/Mampiz/llm-gateway/actions/workflows/tests.yml/badge.svg)](https://github.com/Mampiz/llm-gateway/actions/workflows/tests.yml) | `v1.0.0` | 215 |
-| **[idp-backstage](https://github.com/Mampiz/idp-backstage)** | [![ci](https://github.com/Mampiz/idp-backstage/actions/workflows/go.yml/badge.svg)](https://github.com/Mampiz/idp-backstage/actions/workflows/go.yml) | unreleased | 62 |
-
-<!-- proof:end -->
-
-<p align="center">
-  <sub>Regenerated weekly by <a href="scripts/proof.py">a script in this repo</a>.
-  The badges are served by GitHub Actions itself, so they cannot go stale or
-  disappear with somebody else's hosting.</sub>
-</p>
-
-<br>
-
 ## Language mix
 
 <p align="center">
