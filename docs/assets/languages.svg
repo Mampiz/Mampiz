@@ -4,25 +4,25 @@
 <text x="0" y="18" class="p" text-anchor="end" transform="translate(860,0)">1.4 MB of code across 11 public repositories</text>
 <clipPath id="r"><rect x="0" y="46" width="860" height="14" rx="7"/></clipPath>
 <g clip-path="url(#r)">
-<rect x="0.00" y="46" width="416.89" height="14" fill="#00ADD8"/>
-<rect x="416.89" y="46" width="105.89" height="14" fill="#89e051"/>
-<rect x="522.79" y="46" width="88.92" height="14" fill="#3178c6"/>
-<rect x="611.70" y="46" width="73.07" height="14" fill="#3572A5"/>
-<rect x="684.77" y="46" width="61.60" height="14" fill="#f1e05a"/>
-<rect x="746.37" y="46" width="44.26" height="14" fill="#ff5a03"/>
-<rect x="790.63" y="46" width="22.52" height="14" fill="#427819"/>
-<rect x="813.15" y="46" width="16.93" height="14" fill="#b07219"/>
-<rect x="830.08" y="46" width="29.92" height="14" fill="#8b949e"/>
+<rect x="0.00" y="46" width="417.92" height="14" fill="#00ADD8"/>
+<rect x="417.92" y="46" width="106.15" height="14" fill="#89e051"/>
+<rect x="524.07" y="46" width="91.97" height="14" fill="#3178c6"/>
+<rect x="616.04" y="46" width="73.25" height="14" fill="#3572A5"/>
+<rect x="689.30" y="46" width="62.16" height="14" fill="#f1e05a"/>
+<rect x="751.46" y="46" width="38.92" height="14" fill="#ff5a03"/>
+<rect x="790.37" y="46" width="22.57" height="14" fill="#427819"/>
+<rect x="812.95" y="46" width="16.97" height="14" fill="#b07219"/>
+<rect x="829.91" y="46" width="30.09" height="14" fill="#8b949e"/>
 </g>
 <circle cx="6.0" cy="90.0" r="6" fill="#00ADD8"/>
 <text x="20.0" y="94.5" class="t">Go</text>
-<text x="248.7" y="94.5" class="t" text-anchor="end">48.5%</text>
+<text x="248.7" y="94.5" class="t" text-anchor="end">48.6%</text>
 <circle cx="6.0" cy="116.0" r="6" fill="#89e051"/>
 <text x="20.0" y="120.5" class="t">Shell</text>
 <text x="248.7" y="120.5" class="t" text-anchor="end">12.3%</text>
 <circle cx="6.0" cy="142.0" r="6" fill="#3178c6"/>
 <text x="20.0" y="146.5" class="t">TypeScript</text>
-<text x="248.7" y="146.5" class="t" text-anchor="end">10.3%</text>
+<text x="248.7" y="146.5" class="t" text-anchor="end">10.7%</text>
 <circle cx="292.7" cy="90.0" r="6" fill="#3572A5"/>
 <text x="306.7" y="94.5" class="t">Python</text>
 <text x="535.3" y="94.5" class="t" text-anchor="end">8.5%</text>
@@ -31,7 +31,7 @@
 <text x="535.3" y="120.5" class="t" text-anchor="end">7.2%</text>
 <circle cx="292.7" cy="142.0" r="6" fill="#ff5a03"/>
 <text x="306.7" y="146.5" class="t">Astro</text>
-<text x="535.3" y="146.5" class="t" text-anchor="end">5.1%</text>
+<text x="535.3" y="146.5" class="t" text-anchor="end">4.5%</text>
 <circle cx="579.3" cy="90.0" r="6" fill="#427819"/>
 <text x="593.3" y="94.5" class="t">Makefile</text>
 <text x="822.0" y="94.5" class="t" text-anchor="end">2.6%</text>
