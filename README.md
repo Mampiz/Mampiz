@@ -8,11 +8,11 @@
 
 ## About
 
-I got into this because I liked taking things apart to see why they broke. That instinct got me into automotive: bootloaders, AUTOSAR, diagnostics, secure boot — a world where you can't just redeploy on Friday afternoon, because your code is now inside somebody's car doing 120 on the AP-7.
+I got into this because I liked taking things apart to see why they broke. That instinct got me into automotive: bootloaders, AUTOSAR, diagnostics, secure boot. A world where you can't just redeploy on Friday afternoon, because your code is now inside somebody's car doing 120 on the AP-7.
 
 Somewhere along the way I discovered platform engineering and realised the cloud people had reinvented everything I already knew, but with better tooling and much nicer error messages. Signed firmware? Signed container images. A bootloader refusing to run unverified code? Admission webhook. Watchdog timer? Liveness probe. So now I do both, and I'm slowly leaning cloud-ward.
 
-Outside of that: I'm from here, I speak Spanish and Catalan, and I will absolutely talk your ear off about why `latest` is a terrible image tag if you let me.
+What I actually enjoy is the unglamorous half: the failure path, the runbook, the error message somebody has to read at three in the morning. Everyone gets the demo working. I'm from Barcelona, so I do all this in Spanish, Catalan and English, and I will complain about mutable image tags in all three.
 
 <br>
 
@@ -56,7 +56,7 @@ Every image below is a real recording from the repository it sits next to.
 
 Admission control that ties a workload to the build that produced it. Not *this image is signed*, but *this image was built by the workflow that belongs to this service*.
 
-The third attempt in that recording is the whole point: an image signed for real, by the same trusted builder, from the wrong workflow — refused anyway. A control that only catches unsigned images tells you nothing you didn't already know.
+The third attempt in that recording is the whole point: an image signed for real, by the same trusted builder, from the wrong workflow, refused anyway. A control that only catches unsigned images tells you nothing you didn't already know.
 
   </td>
   </tr>
@@ -71,7 +71,7 @@ The third attempt in that recording is the whole point: an image signed for real
 
 `Go` · `controller-runtime` · `Kubernetes`
 
-A Kubernetes operator. You write one small `WebApp` resource and it takes care of the Deployment, the Service, the autoscaler and the disruption budget — forever.
+A Kubernetes operator. You write one small `WebApp` resource and it takes care of the Deployment, the Service, the autoscaler and the disruption budget, forever.
 
 Admission webhooks, Prometheus metrics, a Grafana dashboard, and scale numbers I actually measured instead of vibing.
 
@@ -90,7 +90,7 @@ Admission webhooks, Prometheus metrics, a Grafana dashboard, and scale numbers I
 
 An Internal Developer Platform. Fill in that form and, before you finish reading the confirmation page, you have a GitHub repo with CI *and* a live workload in Kubernetes.
 
-My favourite part isn't the demo — it's the README section on what happens when it half-fails. Turns out that's the interesting engineering.
+My favourite part isn't the demo. It's the README section on what happens when it half-fails. Turns out that's the interesting engineering.
 
   </td>
   </tr>
@@ -122,7 +122,7 @@ Started as an excuse to write concurrent Go harder than a worker-pool tutorial. 
 
 `YOLO12` · `FastAPI` · `React` · `AWS`
 
-My final degree project at UPC, built with a local environmental association. Point a camera at a drinking trough — or upload a video — and it tells you which bird species showed up, where and when.
+My final degree project at UPC, built with a local environmental association. Point a camera at a drinking trough, or upload a video, and it tells you which bird species showed up, where and when.
 
 Two-stage YOLO12 training (101 species, mAP@0.5 of 0.910 on my own validation split) and an RTMP→HLS pipeline that draws boxes on a live stream. [Live demo](https://automatic-bird-identification-syste.vercel.app).
 
@@ -136,7 +136,7 @@ Two-stage YOLO12 training (101 species, mAP@0.5 of 0.910 on my own validation sp
 
 `Astro` · `Tailwind` · `GitHub Pages`
 
-My portfolio: one static page, no client framework, a few kilobytes of inline JavaScript — and the same real recordings you see above instead of stock illustrations. [Have a look](https://mampiz.github.io/mampiz.dev/).
+My portfolio: one static page, no client framework, a few kilobytes of inline JavaScript, and the same real recordings you see above instead of stock illustrations. [Have a look](https://mampiz.github.io/mampiz.dev/).
 
   </td>
   </tr>
