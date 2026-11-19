@@ -4,13 +4,20 @@
   <sub><b>Go</b> · <b>Kubernetes</b> · Platform engineering · Automotive firmware</sub>
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/now-Software%20Engineer%20%40%20NXP-1f2937?style=flat-square" alt="Software Engineer at NXP">
+  <img src="https://img.shields.io/badge/based%20in-Barcelona%20·%20open%20to%20remote-1f2937?style=flat-square" alt="Barcelona, open to remote">
+  <a href="https://mampiz.github.io/mampiz.dev/"><img src="https://img.shields.io/badge/portfolio-mampiz.dev-0ea5e9?style=flat-square" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/josep-mampel-marques"><img src="https://img.shields.io/badge/LinkedIn-connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+</p>
+
 <br>
 
 ## About
 
 I got into this because I liked taking things apart to see why they broke. That instinct got me into automotive: bootloaders, AUTOSAR, diagnostics, secure boot. A world where you can't just redeploy on Friday afternoon, because your code is now inside somebody's car doing 120 on the AP-7.
 
-Somewhere along the way I discovered platform engineering and realised the cloud people had reinvented everything I already knew, but with better tooling and much nicer error messages. Signed firmware? Signed container images. A bootloader refusing to run unverified code? Admission webhook. Watchdog timer? Liveness probe. So now I do both, and I'm slowly leaning cloud-ward.
+Somewhere along the way I discovered platform engineering and realised the cloud people had reinvented everything I already knew, but with better tooling and much nicer error messages. Signed firmware? Signed container images. A bootloader refusing to run unverified code? Admission webhook. Watchdog timer? Liveness probe. So now I do both.
 
 What I actually enjoy is the unglamorous half: the failure path, the runbook, the error message somebody has to read at three in the morning. Everyone gets the demo working. I'm from Barcelona, so I do all this in Spanish, Catalan and English, and I will complain about mutable image tags in all three.
 
@@ -51,7 +58,7 @@ What I actually enjoy is the unglamorous half: the failure path, the runbook, th
 
 Admission control that ties a workload to the build that produced it. Not *this image is signed*, but *this image was built by the workflow that belongs to this service*.
 
-The third attempt in that recording is the whole point: an image signed for real, by the same trusted builder, from the wrong workflow, refused anyway. A control that only catches unsigned images tells you nothing you didn't already know.
+The case that matters: an image signed for real, by the same trusted builder, from the wrong workflow, refused anyway. A control that only catches unsigned images tells you nothing you didn't already know.
 
   </td>
     <td width="50%" valign="top">
@@ -114,6 +121,13 @@ My portfolio: one static page, no client framework, a few kilobytes of inline Ja
   </tr>
 </table>
 
+## Upstream, in my evenings
+
+I also send fixes to the tools I use. The ones that got merged so far:
+
+- **[kubebuilder #6198](https://github.com/kubernetes-sigs/kubebuilder/pull/6198)**: the CronJob tutorial test failed only when it ran across minute 1 of an hour, which is the most annoying kind of flaky. Gave the test reconciler a frozen clock and it stopped caring what time it is.
+- **[terraform-provider-azurerm #33891](https://github.com/hashicorp/terraform-provider-azurerm/pull/33891)**: the AKS docs promised you could leave `revisions` empty. The schema disagreed. Now they agree.
+
 ## Language mix
 
 <p align="center">
@@ -138,5 +152,5 @@ My portfolio: one static page, no client framework, a few kilobytes of inline Ja
 </p>
 
 <p align="center">
-  <sub>Barcelona · open to remote</sub>
+  <sub>Barcelona · open to remote · happy to talk about embedded, platform or backend roles</sub>
 </p>
