@@ -127,10 +127,10 @@ My portfolio: one static page, no client framework, a few kilobytes of inline Ja
 
 | | CI | Latest release | Tests |
 |---|---|---|---|
-| **[provenance-gate](https://github.com/Mampiz/provenance-gate)** | [![ci](https://github.com/Mampiz/provenance-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/Mampiz/provenance-gate/actions/workflows/ci.yml) | unreleased | 23 |
-| **[webapp-operator](https://github.com/Mampiz/webapp-operator)** | [![ci](https://github.com/Mampiz/webapp-operator/actions/workflows/test.yml/badge.svg)](https://github.com/Mampiz/webapp-operator/actions/workflows/test.yml) | `v1.1.0` | 42 |
-| **[llm-gateway](https://github.com/Mampiz/llm-gateway)** | [![ci](https://github.com/Mampiz/llm-gateway/actions/workflows/tests.yml/badge.svg)](https://github.com/Mampiz/llm-gateway/actions/workflows/tests.yml) | `v1.0.0` | 216 |
-| **[idp-backstage](https://github.com/Mampiz/idp-backstage)** | [![ci](https://github.com/Mampiz/idp-backstage/actions/workflows/go.yml/badge.svg)](https://github.com/Mampiz/idp-backstage/actions/workflows/go.yml) | unreleased | 62 |
+| **[provenance-gate](https://github.com/Mampiz/provenance-gate)** | [![ci](https://github.com/Mampiz/provenance-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/Mampiz/provenance-gate/actions/workflows/ci.yml) | `v0.1.0` | 23 |
+| **[webapp-operator](https://github.com/Mampiz/webapp-operator)** | [![ci](https://github.com/Mampiz/webapp-operator/actions/workflows/test.yml/badge.svg)](https://github.com/Mampiz/webapp-operator/actions/workflows/test.yml) | `v1.1.1` | 42 |
+| **[llm-gateway](https://github.com/Mampiz/llm-gateway)** | [![ci](https://github.com/Mampiz/llm-gateway/actions/workflows/tests.yml/badge.svg)](https://github.com/Mampiz/llm-gateway/actions/workflows/tests.yml) | `v1.0.1` | 216 |
+| **[idp-backstage](https://github.com/Mampiz/idp-backstage)** | [![ci](https://github.com/Mampiz/idp-backstage/actions/workflows/go.yml/badge.svg)](https://github.com/Mampiz/idp-backstage/actions/workflows/go.yml) | `v0.1.0` | 62 |
 
 <!-- proof:end -->
 
