@@ -148,7 +148,7 @@ I also send fixes to the tools I use. The ones that got merged so far:
 
 <p align="center">
   <img src="docs/assets/languages.svg" width="860"
-       alt="Language breakdown across public repositories: Go 48.8%, Shell 12.4%, TypeScript 10.4%, Python 7.9%, JavaScript 7.2%, Astro 5.2%, Makefile 2.6%, Java 2.0%.">
+       alt="Language breakdown across public repositories: Go 51.1%, Shell 13.5%, Python 8.6%, JavaScript 7.8%, TypeScript 6.7%, Astro 6.1%, Makefile 2.9%, Go Template 1.4%.">
 </p>
 
 <p align="center">

@@ -19,6 +19,9 @@ from collections import Counter
 USER = "Mampiz"
 OUT = pathlib.Path(__file__).resolve().parent.parent / "docs" / "assets" / "languages.svg"
 TOP = 8
+# The HTML in these repositories is generated (mostly one architecture diagram),
+# so it is not counted as code.
+IGNORE = {"HTML"}
 
 # GitHub's own language colours (github/linguist)
 COLOURS = {
@@ -49,6 +52,8 @@ def collect():
             counted += 1
         except subprocess.CalledProcessError:
             pass
+    for name in IGNORE:
+        totals.pop(name, None)
     return totals, counted
 
 
