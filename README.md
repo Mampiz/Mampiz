@@ -125,7 +125,10 @@ My portfolio: one static page, no client framework, a few kilobytes of inline Ja
 
 I also send fixes to the tools I use. The ones that got merged so far:
 
+- **[kubebuilder #6207](https://github.com/kubernetes-sigs/kubebuilder/pull/6207)**: `kubebuilder edit --license none` deleted the header file and left the Makefile still pointing at it. Now the two stay in step.
+- **[kubebuilder #6218](https://github.com/kubernetes-sigs/kubebuilder/pull/6218)**: moved the Go scaffold to controller-runtime v0.25.3 and regenerated the samples.
 - **[kubebuilder #6198](https://github.com/kubernetes-sigs/kubebuilder/pull/6198)**: the CronJob tutorial test failed only when it ran across minute 1 of an hour, which is the most annoying kind of flaky. Gave the test reconciler a frozen clock and it stopped caring what time it is.
+- **[Open Policy Agent #9599](https://github.com/open-policy-agent/opa/pull/9599)**: a comment in the middle of a `with` chain made `opa fmt` lose the indentation. It keeps it now.
 - **[terraform-provider-azurerm #33891](https://github.com/hashicorp/terraform-provider-azurerm/pull/33891)**: the AKS docs promised you could leave `revisions` empty. The schema disagreed. Now they agree.
 
 ## Language mix
