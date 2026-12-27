@@ -52,6 +52,30 @@ What I actually enjoy is the unglamorous half: the failure path, the runbook, th
   <tr>
     <td width="50%" valign="top">
 
+### [platform-infra](https://github.com/Mampiz/platform-infra)
+
+`Terraform` · `Argo CD` · `EKS`
+
+Where the other projects stop being separate demos. Terraform builds the ground, Argo CD builds the rest from Git, and an empty cluster is a working platform in about five minutes.
+
+CI builds the whole thing from nothing, then breaks it by hand to see who repairs it. Under two seconds, so far. The AWS half is written and tested, and waiting for its first real bill.
+
+  </td>
+    <td width="50%" valign="top">
+
+### [inference-platform](https://github.com/Mampiz/inference-platform)
+
+`Gateway API` · `KEDA` · `Kueue` · `DRA`
+
+Serving language models without paying for GPUs that nobody is using. The model sleeps at zero replicas. Forty requests arrive at once, and all forty get an answer.
+
+The GPUs are mock devices, and the README says so before you have to ask. What is real is the routing, the queueing and the scheduling.
+
+  </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
 ### [provenance-gate](https://github.com/Mampiz/provenance-gate)
 
 `Go` · `Sigstore` · `admission control`
@@ -133,6 +157,8 @@ My portfolio: one static page, no client framework, a few kilobytes of inline Ja
 | **[idp-backstage](https://github.com/Mampiz/idp-backstage)** | [![ci](https://github.com/Mampiz/idp-backstage/actions/workflows/go.yml/badge.svg)](https://github.com/Mampiz/idp-backstage/actions/workflows/go.yml) | `v0.1.0` | 62 |
 
 <!-- proof:end -->
+
+The two platforms have no releases. Their proof is a run that starts from an empty cluster every time: [![platform-infra](https://github.com/Mampiz/platform-infra/actions/workflows/platform-e2e.yml/badge.svg)](https://github.com/Mampiz/platform-infra/actions/workflows/platform-e2e.yml) [![inference-platform](https://github.com/Mampiz/inference-platform/actions/workflows/e2e.yml/badge.svg)](https://github.com/Mampiz/inference-platform/actions/workflows/e2e.yml)
 
 ## Upstream, in my evenings
 
